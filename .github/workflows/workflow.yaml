@@ -40,12 +40,7 @@ jobs:
 
       - name: Print Multiple job    
         run: |
-          whomi
           pwd
           hostname
           date 
-          ls -la 
-          uname -a 
-          df -h 
-          free -m 
-          ip add 
+        
