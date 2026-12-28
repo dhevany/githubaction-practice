@@ -6,7 +6,7 @@ jobs:
 
   job_build:
     runs-on: Ubuntu-latest
-    Steps:
+    steps:
 
       - name: Print greetings 
         run: echo "Hello , Git hub Actions"
@@ -19,7 +19,7 @@ jobs:
 
   Job_Test:
     runs-on: Ubuntu-latest
-    Steps:
+    steps:
 
       - name: Print test
         run: echo "Test Job"
@@ -33,7 +33,7 @@ jobs:
 
   Job_deploy:
     runs-on: Ubuntu-latest
-    Steps:
+    steps:
 
       - name: Print Deploy
         run: echo "Deploy Job"
@@ -49,4 +49,3 @@ jobs:
           df -h 
           free -m 
           ip add 
-          
