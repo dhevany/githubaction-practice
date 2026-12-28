@@ -40,7 +40,6 @@ jobs:
 
       - name: Print Multiple job    
         run: |
-          whomi
           pwd
           hostname
           date 
