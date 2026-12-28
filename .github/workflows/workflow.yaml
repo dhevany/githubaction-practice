@@ -1,0 +1,52 @@
+name: Workflow-one
+
+on: workflow_dispatch
+
+jobs:
+
+  job_build:
+    runs-on: Ubuntu-latest
+    Steps:
+
+      - name: Print greetings 
+        run: echo "Hello , Git hub Actions"
+
+      - name: Print Multiple    
+        run: |
+          echo " This steps runs several shel commands"
+          echo "Today's runers is : $RUNNER_OS"
+          echo  "The Repository is ${GITHUB_REPOSITORY}"
+
+  Job_Test:
+    runs-on: Ubuntu-latest
+    Steps:
+
+      - name: Print test
+        run: echo "Test Job"
+
+      - name: Print Multiple    
+        run: |
+          echo " This steps runs several shel commands" 
+          echo "Today's runers is : $RUNNER_OS"
+          echo  "The Repository is ${GITHUB_REPOSITORY}"
+  
+
+  Job_deploy:
+    runs-on: Ubuntu-latest
+    Steps:
+
+      - name: Print Deploy
+        run: echo "Deploy Job"
+
+      - name: Print Multiple job    
+        run: |
+          whomi
+          pwd
+          hostname
+          date 
+          ls -la 
+          uname -a 
+          df -h 
+          free -m 
+          ip add 
+          
