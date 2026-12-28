@@ -1,0 +1,20 @@
+name:  02 - on push
+
+on: push
+
+jobs:
+
+  mybuild:
+    runs-on: Ubuntu-latest
+    steps:
+
+      - name: Show what triggeed this run
+        run: |
+
+          echo  "Event name : $GUITHUB_EVENT_NAME" # -->push
+          echo  "Branch ref : $GUITHUB_REF" # -->p refs/heads/<branch>
+          echo  "Commit SHA : $GUITHUB_SHA" 
+           echo "Pushed by : $GUITHUB_ACTOR"
+  
+
+  
