@@ -1,0 +1,22 @@
+name:  04 -On Push (filter by branch and path)
+
+on:
+  push:
+    branches:
+      - master 
+      - 'release/**'  # any branch starting with release/ (** = wildcard)
+    paths:
+      - 'src/**'  # only run if files in src/ folder are changed
+      - '**.js'   #.... or any JavaScript file is changed
+
+
+
+jobs:
+  filtered-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: This only rund for the branches/path above
+        run: echo " Relevent changes detected on branch  ${{ github.ref_name}}"
+          
+          
+      
