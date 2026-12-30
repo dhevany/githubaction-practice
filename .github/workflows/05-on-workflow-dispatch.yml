@@ -40,7 +40,7 @@ jobs:
         run: |
           echo "Environment  : ${{ inputs.environment }}"
           echo "Version      : ${{ inputs.version }}"
-          echo "Dry run?     : ${{ inputs.dry_run}}
+          echo "Dry run?     : ${{ inputs.dry_run}}"
 
 
 
