@@ -21,7 +21,7 @@ on:
           - dr
           
       version:
-        description: 'versiuon to deploy'
+        description: 'version to deploy'
         required: false
         default: '1.0.0'
         type: string
