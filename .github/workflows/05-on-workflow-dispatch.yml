@@ -2,7 +2,7 @@
 # Adds a "Run workflow" button to the Actions tab.
 # Great for deployments, one-off tasks, or letting testers pick options.
 
-name: 05 Manual Run wuth Inputs
+name: 05 Manual Run with Inputs
 
 on:
   workflow_dispatch:
