@@ -7,6 +7,7 @@ name: 05 Manual Run with Inputs
 on:
   workflow_dispatch:
     inputs:
+    
       environment:
         description: 'Target environment'
         required: true
@@ -15,11 +16,16 @@ on:
         options:
           - staging
           - production
+          - development
+          - quality 
+          - dr
+          
       version:
         description: 'versiuon to deploy'
         required: false
         default: '1.0.0'
         type: string
+        
       dry_run:
         description: 'versiuon to deploy'
         required: false
