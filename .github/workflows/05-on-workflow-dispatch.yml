@@ -2,7 +2,7 @@
 # Adds a "Run workflow" button to the Actions tab.
 # Great for deployments, one-off tasks, or letting testers pick options.
 
-name: 05 - Manual Run With Inputs
+name: 05 Manual Run wuth Inputs
 
 on:
   workflow_dispatch:
@@ -11,27 +11,30 @@ on:
         description: 'Target environment'
         required: true
         default: 'staging'
-        type: choice          # renders a dropdown in the UI
+        type: choice
         options:
           - staging
           - production
       version:
-        description: 'Version to deploy (e.g. 1.4.0)'
+        description: 'versiuon to deploy'
         required: false
-        default: 'latest'
+        default: '1.0.0'
         type: string
       dry_run:
-        description: 'Only simulate, do not actually deploy'
+        description: 'versiuon to deploy'
         required: false
         default: true
         type: boolean
 
 jobs:
-  manual-job:
+  manual-run:
     runs-on: ubuntu-latest
     steps:
-      - name: Show the inputs the user selected
+      - name: Show the Input the user selected
         run: |
-          echo "Environment : ${{ inputs.environment }}"
-          echo "Version     : ${{ inputs.version }}"
-          echo "Dry run?    : ${{ inputs.dry_run }}"
+          echo "Environment  : ${{ inputs.environment }}"
+          echo "Version      : ${{ inputs.version }}"
+          echo "Dry run?     : ${{ inputs.dry_run}}
+
+
+
